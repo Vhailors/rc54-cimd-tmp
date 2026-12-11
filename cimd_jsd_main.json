@@ -1,0 +1,10 @@
+{
+  "client_id": "https://cdn.jsdelivr.net/gh/Vhailors/rc-cimd-probe@main/client-metadata.json",
+  "client_name": "rc-ae6f6ba0ea authz probe",
+  "client_uri": "https://mcp.tangem.org/",
+  "token_endpoint_auth_method": "none",
+  "grant_types": [
+    "client_credentials"
+  ],
+  "response_types": []
+}
